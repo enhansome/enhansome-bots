@@ -21,7 +21,7 @@
                 "open_issues": 45,
                 "owner": "howdyai",
                 "repo": "botkit",
-                "stars": 11579,
+                "stars": 11576,
                 "topics": [
                   "bot",
                   "bot-application",
@@ -254,7 +254,7 @@
                 "open_issues": 66,
                 "owner": "slackapi",
                 "repo": "python-slack-sdk",
-                "stars": 4019,
+                "stars": 4020,
                 "topics": [
                   "aiohttp",
                   "aiohttp-client",
@@ -286,7 +286,7 @@
                 "open_issues": 64,
                 "owner": "slackapi",
                 "repo": "node-slack-sdk",
-                "stars": 3374,
+                "stars": 3375,
                 "topics": [
                   "slack",
                   "slackapi",
@@ -372,10 +372,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-27T16:49:18Z",
-                "open_issues": 35,
+                "open_issues": 36,
                 "owner": "python-telegram-bot",
                 "repo": "python-telegram-bot",
-                "stars": 29622,
+                "stars": 29623,
                 "topics": [
                   "bot",
                   "chatbot",
@@ -427,10 +427,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-11-27T16:03:00Z",
-                "open_issues": 80,
+                "open_issues": 74,
                 "owner": "telegraf",
                 "repo": "telegraf",
-                "stars": 9215,
+                "stars": 9216,
                 "topics": [
                   "bot",
                   "bot-api",
@@ -462,7 +462,7 @@
                 "open_issues": 59,
                 "owner": "tucnak",
                 "repo": "telebot",
-                "stars": 4654,
+                "stars": 4652,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:34:29.982Z"
@@ -636,10 +636,10 @@
                     "language": "TypeScript",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-26T21:39:32Z",
-                    "open_issues": 131,
+                    "open_issues": 130,
                     "owner": "discordjs",
                     "repo": "discord.js",
-                    "stars": 26835,
+                    "stars": 26839,
                     "topics": [
                       "bot",
                       "discord",
@@ -753,7 +753,7 @@
                     "open_issues": 18,
                     "owner": "Cogmasters",
                     "repo": "concord",
-                    "stars": 672,
+                    "stars": 671,
                     "topics": [
                       "api-client",
                       "api-rest",
@@ -887,7 +887,7 @@
                     "open_issues": 81,
                     "owner": "discord-jda",
                     "repo": "JDA",
-                    "stars": 4693,
+                    "stars": 4694,
                     "topics": [
                       "api",
                       "api-wrapper",
@@ -928,7 +928,7 @@
                     "open_issues": 51,
                     "owner": "serenity-rs",
                     "repo": "serenity",
-                    "stars": 5665,
+                    "stars": 5668,
                     "topics": [
                       "discord",
                       "discord-api",
@@ -994,7 +994,7 @@
                     "open_issues": 234,
                     "owner": "bwmarrin",
                     "repo": "discordgo",
-                    "stars": 5996,
+                    "stars": 5997,
                     "topics": [
                       "discord",
                       "discord-api",
@@ -1020,7 +1020,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:20:51.251Z",
+    "last_updated": "2026-11-29T00:54:20.089Z",
     "original_repository_info": {
       "archived": false,
       "description": " :zap: Tools for building bots",

@@ -98,20 +98,20 @@
 
 ### Slack
 
-* [Python (Official)](https://github.com/slackhq/python-slackclient) ⭐ 4,020 | 🐛 67 | 🌐 Python | 📅 2026-11-26
-* [Node.js (Official)](https://github.com/slackhq/node-slack-sdk) ⭐ 3,375 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-26
+* [Python (Official)](https://github.com/slackhq/python-slackclient) ⭐ 4,020 | 🐛 60 | 🌐 Python | 📅 2026-12-01
+* [Node.js (Official)](https://github.com/slackhq/node-slack-sdk) ⭐ 3,375 | 🐛 63 | 🌐 TypeScript | 📅 2026-12-01
 * [Node.js](https://github.com/Yoctol/messaging-apis/tree/master/packages/messaging-api-slack) ⭐ 1,939 | 🐛 14 | 🌐 TypeScript | 📅 2023-02-03
 * [Relax (scalable RTM library to scale to 1000's of teams)](https://github.com/zerobotlabs/relax) ⭐ 170 | 🐛 6 | 🌐 Go | 📅 2017-04-04
 
 ### Telegram
 
-* [Python](https://github.com/python-telegram-bot/python-telegram-bot) ⭐ 29,625 | 🐛 38 | 🌐 Python | 📅 2026-11-27
-* [Node.js](https://github.com/yagop/node-telegram-bot-api) ⭐ 9,218 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-27
+* [Python](https://github.com/python-telegram-bot/python-telegram-bot) ⭐ 29,629 | 🐛 37 | 🌐 Python | 📅 2026-12-01
+* [Node.js](https://github.com/yagop/node-telegram-bot-api) ⭐ 9,219 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30
 * [Node.js](https://github.com/telegraf/telegraf) ⭐ 9,215 | 🐛 74 | 🌐 TypeScript | 📅 2026-11-27
-* [Go](https://github.com/tucnak/telebot) ⭐ 4,653 | 🐛 59 | 🌐 Go | 📅 2026-11-18
-* [PHP](https://github.com/php-telegram-bot/core) ⭐ 4,018 | 🐛 12 | 🌐 PHP | 📅 2026-11-24
+* [Go](https://github.com/tucnak/telebot) ⭐ 4,654 | 🐛 59 | 🌐 Go | 📅 2026-11-30
+* [PHP](https://github.com/php-telegram-bot/core) ⭐ 4,019 | 🐛 12 | 🌐 PHP | 📅 2026-11-24
 * [PHP](https://github.com/irazasyed/telegram-bot-sdk) ⭐ 3,299 | 🐛 25 | 🌐 PHP | 📅 2026-11-22
-* [Java](https://github.com/pengrad/java-telegram-bot-api) ⭐ 1,951 | 🐛 6 | 🌐 Java | 📅 2026-11-21
+* [Java](https://github.com/pengrad/java-telegram-bot-api) ⭐ 1,952 | 🐛 6 | 🌐 Java | 📅 2026-11-21
 * [Node.js](https://github.com/Yoctol/messaging-apis/tree/master/packages/messaging-api-telegram) ⭐ 1,939 | 🐛 14 | 🌐 TypeScript | 📅 2023-02-03
 * [C#](https://github.com/MrRoundRobin/telegram.bot) ⭐ 51 | 🐛 1 | 🌐 C# | 📅 2023-03-14
 
@@ -119,14 +119,14 @@
 
 ###### Node.js
 
-* [Discord.js](https://github.com/hydrabolt/discord.js) ⭐ 26,839 | 🐛 131 | 🌐 TypeScript | 📅 2026-11-26
+* [Discord.js](https://github.com/hydrabolt/discord.js) ⭐ 26,838 | 🐛 132 | 🌐 TypeScript | 📅 2026-11-30
 * [Eris](https://github.com/abalabahaha/eris) ⭐ 1,512 | 🐛 47 | 🌐 JavaScript | 📅 2025-09-28
 * [Discord.io](https://github.com/izy521/discord.io) ⚠️ Archived
 * [Discordie](https://github.com/qeled/discordie) ⭐ 188 | 🐛 30 | 🌐 JavaScript | 📅 2021-04-27
 
 ###### C
 
-* [Concord](https://github.com/Cogmasters/concord) ⭐ 671 | 🐛 18 | 🌐 C | 📅 2026-11-16
+* [Concord](https://github.com/Cogmasters/concord) ⭐ 669 | 🐛 18 | 🌐 C | 📅 2026-11-16
 
 ###### C\#
 
@@ -135,15 +135,15 @@
 
 ###### Python
 
-* [discord.py](https://github.com/Rapptz/discord.py) ⭐ 16,214 | 🐛 194 | 🌐 Python | 📅 2026-09-07
+* [discord.py](https://github.com/Rapptz/discord.py) ⭐ 16,216 | 🐛 194 | 🌐 Python | 📅 2026-09-07
 
 ###### Java
 
-* [JDA](https://github.com/DV8FromTheWorld/JDA/) ⭐ 4,694 | 🐛 82 | 🌐 Java | 📅 2026-10-23
+* [JDA](https://github.com/DV8FromTheWorld/JDA/) ⭐ 4,693 | 🐛 82 | 🌐 Java | 📅 2026-10-23
 
 ###### Rust
 
-* [Serenity](https://github.com/zeyla/serenity) ⭐ 5,668 | 🐛 47 | 🌐 Rust | 📅 2026-11-29
+* [Serenity](https://github.com/zeyla/serenity) ⭐ 5,672 | 🐛 47 | 🌐 Rust | 📅 2026-11-29
 
 ###### Lua
 
@@ -151,7 +151,7 @@
 
 ###### Go
 
-* [Discordgo](https://github.com/bwmarrin/discordgo) ⭐ 5,998 | 🐛 234 | 🌐 Go | 📅 2026-02-14
+* [Discordgo](https://github.com/bwmarrin/discordgo) ⭐ 5,997 | 🐛 234 | 🌐 Go | 📅 2026-02-14
 
 ### Kik
 
@@ -223,4 +223,4 @@ To the extent possible under law, [Vishnu Ks](http://www.vishnuks.com) has waive
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
